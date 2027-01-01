@@ -10,7 +10,7 @@
   "dependencies": {
     "@mainichi/core": "*",
     "@mainichi/integrations": "*",
-    "tsx": "^4.0.0",
+    "tsx": "^4.23.16",
     "zod": "^4.0.0"
   }
 }
